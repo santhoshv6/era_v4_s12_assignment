@@ -1,0 +1,42 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: Hello, my name is
+
+------------------------------------------------------------
+
+Hello, my name is England; and
+Unsheathe of wreck.
+
+KING RICHARD III:
+Who's name o'er that word
+I have heard for her uncleine; and how it be said
+More bound, with no worse
+Than when he be married to the father's son:
+Is there no more.
+
+QUEEN ELIZABETH:
+That do that time shall not like a world.
+
+KING RICHARD III:
+-brain'd!
+
+KING RICHARD III:
+No, not like an angry eye.
+
+QUEEN ELIZABETH:
+Peace, let's fair son.
+
+QUEEN ELIZABETH:
+ gentle bodans
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================

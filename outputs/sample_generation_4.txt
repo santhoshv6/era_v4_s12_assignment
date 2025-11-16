@@ -1,0 +1,34 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: Friends, Romans, countrymen
+
+------------------------------------------------------------
+
+Friends, Romans, countrymen, and let them play your king
+Comm awhile,
+And we did never in conscience
+In shame to pass shore it is not to her:
+And for the wrong be it, or himself's weak or repetition.
+
+BUCKINGHAM:
+; I will tell it you, it shall be consul.
+
+DUKE VINCENTIO:
+My lord, I pray you, my lord, to your grace,
+Are you so haste,
+And not theu aw destruction straitvence with you; since we have not to reap proper death,led dear ourselves,
+In wholesome foreforcelivion and the monarchy betimes,
+And please you to see it together,
+Where youth?
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================

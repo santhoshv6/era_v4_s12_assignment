@@ -1,0 +1,39 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: To be or not to be
+
+------------------------------------------------------------
+
+To be or not to be soil'd
+To the copest with sea, laugh,
+J throw, Thomas Melswill let the ca intent
+That bear them to the peace my gracious lord;
+And make thee my lady, to whistle.
+
+HENRY BOLINGBROKE:
+Henry of your sights, hath drawn me; and be not,
+Nor here, presence I,
+Against theBL believed,
+That when you are, access onEre:
+I am content to C into changeling against the Tower.
+
+DUKE OF YORK:
+Must thy gracious mocked.
+
+KING RICHARD II:
+I am sure of honour!
+
+THUMBERLAND:
+How must I was most
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================

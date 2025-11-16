@@ -1,0 +1,392 @@
+12.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.0s 3 0.00s - to python to disable frozen modules.
+12.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.7s 7 0.00s - to python to disable frozen modules.
+12.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+22.4s 9 PyTorch version: 2.6.0+cu124
+22.4s 10 CUDA available: True
+22.6s 11 ✓ Using CUDA GPU: Tesla T4
+22.6s 12 Total GPU memory: 15.8 GB
+22.6s 13 
+22.6s 14 Device selected: cuda
+22.6s 15 ✓ TF32 enabled for faster training
+22.7s 16 ============================================================
+22.7s 17 CHARACTER-LEVEL TOKENIZATION CONFIG
+22.7s 18 ============================================================
+22.7s 19 ✅ Model: 12L-12H-768D (~124M params)
+22.7s 20 ✅ Warmup: 500 steps
+22.7s 21 ✅ Cosine decay: 5000 steps
+22.7s 22 ✅ Gradient clipping: 1
+22.7s 23 Batch: B=8, T=256
+22.7s 24 Target: ~4,000 steps to loss < 0.1
+22.7s 25 ============================================================
+22.7s 26 
+22.7s 27 Learning Rate Schedule Preview:
+22.7s 28 --------------------------------------------------
+22.7s 29 Step     0: lr = 0.000001 (warmup)
+22.7s 30 Step   100: lr = 0.000121 (warmup)
+22.7s 31 Step   500: lr = 0.000600 (decay)
+22.7s 32 Step  1000: lr = 0.000584 (decay)
+22.7s 33 Step  5000: lr = 0.000060 (constant)
+22.7s 34 Step 10000: lr = 0.000060 (constant)
+22.7s 35 Step 15000: lr = 0.000060 (constant)
+22.7s 36 --------------------------------------------------
+22.8s 37 ============================================================
+22.8s 38 GPT2 BPE tokens
+22.8s 39 ✓ Tokenization: GPT-2 BPE (vocab=50,257)
+22.8s 40 (No train/val split - maximizes data utilization)
+22.8s 41 ============================================================
+22.9s 42 ✓ Memory optimization settings applied
+22.9s 43 Initial GPU memory: 0.00 GB
+23.0s 44 
+23.0s 45 ============================================================
+23.0s 46 INITIALIZING MODEL
+23.0s 47 ============================================================
+26.0s 48 ✓ Model moved to cuda
+26.0s 49 ✓ Total parameters: 123,849,984 (123.8M)
+26.0s 50 Compiling model (this may take 1-2 minutes)...
+33.5s 51 ✓ Model compiled successfully - expect 20-30% speedup
+33.5s 52 ============================================================
+33.7s 53 
+33.7s 54 ============================================================
+33.7s 55 CREATING DATALOADERS
+33.7s 56 ============================================================
+33.7s 57 Loading data from: /kaggle/input/shakespeare-full/input.txt
+33.7s 58 ✓ Loaded 1,115,394 characters from file
+35.0s 59 ✓ Total tokens (BPE): 338,025
+35.0s 60 ✓ Tokenization: GPT-2 BPE (vocab=50,257)
+35.0s 61 ============================================================
+35.0s 62 ⚠️  Using ALL 338,025 tokens for train
+35.0s 63 (No train/val split - maximizes data utilization)
+35.0s 64 ============================================================
+35.0s 65 
+35.0s 66 Loading data from: /kaggle/input/shakespeare-full/input.txt
+35.0s 67 ✓ Loaded 1,115,394 characters from file
+35.0s 68 ✓ Total tokens (BPE): 338,025
+35.0s 69 ✓ Tokenization: GPT-2 BPE (vocab=50,257)
+35.0s 70 ============================================================
+35.0s 71 ⚠️  Using ALL 338,025 tokens for val
+35.0s 72 (No train/val split - maximizes data utilization)
+35.0s 73 ============================================================
+35.0s 74 ============================================================
+35.0s 75 
+35.0s 76 ============================================================
+35.0s 77 SETTING UP OPTIMIZER
+35.0s 78 ============================================================
+35.0s 79 ✓ Optimizer: AdamW
+35.0s 80 - Learning rate: 0.0006
+35.0s 81 - Weight decay: 0.01
+35.0s 82 - Betas: (0.9, 0.95)
+35.0s 83 - Fused: True
+35.0s 84 - Using fast fused CUDA kernel
+35.0s 85 ============================================================
+35.1s 86 ✓ Evaluation function defined
+35.2s 87 
+35.2s 88 ============================================================
+35.2s 89 STARTING TRAINING WITH EARLY STOPPING
+35.2s 90 ============================================================
+35.2s 91 
+53.4s 92 W1115 17:56:58.349000 19 torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+53.4s 93 
+53.4s 94 W1115 17:56:58.349000 19 torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+79.4s 95 Step     0/5000 | train_loss: 11.011549 | lr: 1.20e-06 | speed: 0.02 it/s | ETA: 61.2h
+101.9s 96 
+101.9s 97 ============================================================
+101.9s 98 EVAL @ Step 0
+101.9s 99 ============================================================
+101.9s 100 Train loss: 11.011549
+101.9s 101 Val loss:   10.982100
+101.9s 102 Time:       1.1 minutes
+101.9s 103 Best val:   inf
+101.9s 104 Gap:        0.029449
+104.0s 105 ✓ NEW BEST! Improved by inf
+104.0s 106 ✓ Checkpoint saved
+104.0s 107 ============================================================
+104.0s 108 
+111.1s 109 Step    50/5000 | train_loss: 7.985047 | lr: 6.12e-05 | speed: 0.67 it/s | ETA: 2.0h
+118.2s 110 Step   100/5000 | train_loss: 5.901596 | lr: 1.21e-04 | speed: 1.22 it/s | ETA: 1.1h
+125.4s 111 Step   150/5000 | train_loss: 5.931240 | lr: 1.81e-04 | speed: 1.68 it/s | ETA: 0.8h
+132.6s 112 Step   200/5000 | train_loss: 5.000958 | lr: 2.41e-04 | speed: 2.07 it/s | ETA: 0.6h
+139.9s 113 Step   250/5000 | train_loss: 5.149858 | lr: 3.01e-04 | speed: 2.40 it/s | ETA: 0.5h
+147.2s 114 Step   300/5000 | train_loss: 4.604355 | lr: 3.61e-04 | speed: 2.69 it/s | ETA: 0.5h
+154.5s 115 Step   350/5000 | train_loss: 4.887642 | lr: 4.21e-04 | speed: 2.94 it/s | ETA: 0.4h
+161.9s 116 Step   400/5000 | train_loss: 4.554789 | lr: 4.81e-04 | speed: 3.17 it/s | ETA: 0.4h
+169.3s 117 Step   450/5000 | train_loss: 4.798919 | lr: 5.41e-04 | speed: 3.37 it/s | ETA: 0.4h
+176.8s 118 Step   500/5000 | train_loss: 4.965413 | lr: 6.00e-04 | speed: 3.54 it/s | ETA: 0.4h
+184.6s 119 
+184.6s 120 ============================================================
+184.6s 121 EVAL @ Step 500
+184.6s 122 ============================================================
+184.6s 123 Train loss: 4.965413
+184.6s 124 Val loss:   5.090413
+184.6s 125 Time:       2.5 minutes
+184.6s 126 Best val:   10.982100
+184.6s 127 Gap:        0.125000
+188.0s 128 ✓ NEW BEST! Improved by 5.891687
+188.0s 129 ✓ Checkpoint saved
+188.0s 130 ============================================================
+188.0s 131 
+195.5s 132 Step   550/5000 | train_loss: 4.786735 | lr: 6.00e-04 | speed: 3.44 it/s | ETA: 0.4h
+203.2s 133 Step   600/5000 | train_loss: 4.984065 | lr: 5.99e-04 | speed: 3.58 it/s | ETA: 0.3h
+210.8s 134 Step   650/5000 | train_loss: 3.931025 | lr: 5.99e-04 | speed: 3.71 it/s | ETA: 0.3h
+218.5s 135 Step   700/5000 | train_loss: 4.472294 | lr: 5.97e-04 | speed: 3.83 it/s | ETA: 0.3h
+226.2s 136 Step   750/5000 | train_loss: 3.934061 | lr: 5.96e-04 | speed: 3.94 it/s | ETA: 0.3h
+233.9s 137 Step   800/5000 | train_loss: 3.663652 | lr: 5.94e-04 | speed: 4.03 it/s | ETA: 0.3h
+241.7s 138 Step   850/5000 | train_loss: 3.816794 | lr: 5.92e-04 | speed: 4.12 it/s | ETA: 0.3h
+249.6s 139 Step   900/5000 | train_loss: 4.186859 | lr: 5.90e-04 | speed: 4.21 it/s | ETA: 0.3h
+257.5s 140 Step   950/5000 | train_loss: 4.200108 | lr: 5.87e-04 | speed: 4.28 it/s | ETA: 0.3h
+265.4s 141 Step  1000/5000 | train_loss: 3.595744 | lr: 5.84e-04 | speed: 4.35 it/s | ETA: 0.3h
+273.8s 142 
+273.8s 143 ============================================================
+273.8s 144 EVAL @ Step 1000
+273.8s 145 ============================================================
+273.8s 146 Train loss: 3.595744
+273.8s 147 Val loss:   4.229932
+273.8s 148 Time:       4.0 minutes
+273.8s 149 Best val:   5.090413
+273.8s 150 Gap:        0.634188
+277.2s 151 ✓ NEW BEST! Improved by 0.860481
+277.2s 152 ✓ Checkpoint saved
+277.2s 153 ============================================================
+277.2s 154 
+285.1s 155 Step  1050/5000 | train_loss: 3.545921 | lr: 5.80e-04 | speed: 4.21 it/s | ETA: 0.3h
+292.9s 156 Step  1100/5000 | train_loss: 3.881485 | lr: 5.77e-04 | speed: 4.27 it/s | ETA: 0.3h
+300.7s 157 Step  1150/5000 | train_loss: 4.061182 | lr: 5.73e-04 | speed: 4.34 it/s | ETA: 0.2h
+308.5s 158 Step  1200/5000 | train_loss: 3.506779 | lr: 5.68e-04 | speed: 4.40 it/s | ETA: 0.2h
+316.4s 159 Step  1250/5000 | train_loss: 3.617003 | lr: 5.64e-04 | speed: 4.45 it/s | ETA: 0.2h
+324.2s 160 Step  1300/5000 | train_loss: 3.462729 | lr: 5.59e-04 | speed: 4.50 it/s | ETA: 0.2h
+332.1s 161 Step  1350/5000 | train_loss: 3.271996 | lr: 5.54e-04 | speed: 4.55 it/s | ETA: 0.2h
+339.9s 162 Step  1400/5000 | train_loss: 2.918202 | lr: 5.48e-04 | speed: 4.60 it/s | ETA: 0.2h
+347.8s 163 Step  1450/5000 | train_loss: 2.955268 | lr: 5.43e-04 | speed: 4.64 it/s | ETA: 0.2h
+355.6s 164 Step  1500/5000 | train_loss: 2.787755 | lr: 5.37e-04 | speed: 4.69 it/s | ETA: 0.2h
+363.8s 165 
+363.8s 166 ============================================================
+363.8s 167 EVAL @ Step 1500
+363.8s 168 ============================================================
+363.8s 169 Train loss: 2.787755
+363.8s 170 Val loss:   2.923581
+363.8s 171 Time:       5.5 minutes
+363.8s 172 Best val:   4.229932
+363.8s 173 Gap:        0.135826
+367.5s 174 ✓ NEW BEST! Improved by 1.306351
+367.5s 175 ✓ Checkpoint saved
+367.5s 176 ============================================================
+367.5s 177 
+375.2s 178 Step  1550/5000 | train_loss: 3.081364 | lr: 5.31e-04 | speed: 4.56 it/s | ETA: 0.2h
+383.0s 179 Step  1600/5000 | train_loss: 3.073952 | lr: 5.24e-04 | speed: 4.60 it/s | ETA: 0.2h
+390.9s 180 Step  1650/5000 | train_loss: 3.162057 | lr: 5.18e-04 | speed: 4.64 it/s | ETA: 0.2h
+398.8s 181 Step  1700/5000 | train_loss: 2.468230 | lr: 5.11e-04 | speed: 4.68 it/s | ETA: 0.2h
+406.7s 182 Step  1750/5000 | train_loss: 2.166055 | lr: 5.04e-04 | speed: 4.72 it/s | ETA: 0.2h
+414.5s 183 Step  1800/5000 | train_loss: 2.376225 | lr: 4.96e-04 | speed: 4.75 it/s | ETA: 0.2h
+422.4s 184 Step  1850/5000 | train_loss: 2.022023 | lr: 4.89e-04 | speed: 4.78 it/s | ETA: 0.2h
+430.2s 185 Step  1900/5000 | train_loss: 2.132427 | lr: 4.81e-04 | speed: 4.81 it/s | ETA: 0.2h
+438.0s 186 Step  1950/5000 | train_loss: 1.869578 | lr: 4.73e-04 | speed: 4.84 it/s | ETA: 0.2h
+445.8s 187 Step  2000/5000 | train_loss: 1.795126 | lr: 4.65e-04 | speed: 4.87 it/s | ETA: 0.2h
+453.9s 188 
+453.9s 189 ============================================================
+453.9s 190 EVAL @ Step 2000
+453.9s 191 ============================================================
+453.9s 192 Train loss: 1.795126
+453.9s 193 Val loss:   2.998671
+453.9s 194 Time:       7.0 minutes
+453.9s 195 Best val:   2.923581
+453.9s 196 Gap:        1.203545
+453.9s 197 ⚠️  No improvement (1/20)
+453.9s 198 ============================================================
+453.9s 199 
+461.6s 200 Step  2050/5000 | train_loss: 1.516122 | lr: 4.57e-04 | speed: 4.81 it/s | ETA: 0.2h
+469.5s 201 Step  2100/5000 | train_loss: 1.801325 | lr: 4.48e-04 | speed: 4.84 it/s | ETA: 0.2h
+477.3s 202 Step  2150/5000 | train_loss: 1.894967 | lr: 4.40e-04 | speed: 4.87 it/s | ETA: 0.2h
+485.1s 203 Step  2200/5000 | train_loss: 1.422086 | lr: 4.31e-04 | speed: 4.89 it/s | ETA: 0.2h
+493.0s 204 Step  2250/5000 | train_loss: 1.559528 | lr: 4.22e-04 | speed: 4.92 it/s | ETA: 0.2h
+500.8s 205 Step  2300/5000 | train_loss: 1.079782 | lr: 4.13e-04 | speed: 4.94 it/s | ETA: 0.2h
+508.6s 206 Step  2350/5000 | train_loss: 0.962930 | lr: 4.04e-04 | speed: 4.97 it/s | ETA: 0.1h
+516.4s 207 Step  2400/5000 | train_loss: 0.929137 | lr: 3.95e-04 | speed: 4.99 it/s | ETA: 0.1h
+524.3s 208 Step  2450/5000 | train_loss: 0.853549 | lr: 3.86e-04 | speed: 5.01 it/s | ETA: 0.1h
+532.1s 209 Step  2500/5000 | train_loss: 0.530317 | lr: 3.77e-04 | speed: 5.03 it/s | ETA: 0.1h
+540.3s 210 
+540.3s 211 ============================================================
+540.3s 212 EVAL @ Step 2500
+540.3s 213 ============================================================
+540.3s 214 Train loss: 0.530317
+540.3s 215 Val loss:   2.030644
+540.3s 216 Time:       8.4 minutes
+540.3s 217 Best val:   2.923581
+540.3s 218 Gap:        1.500327
+544.0s 219 ✓ NEW BEST! Improved by 0.892937
+544.0s 220 ✓ Checkpoint saved
+544.0s 221 ============================================================
+544.0s 222 
+551.7s 223 Step  2550/5000 | train_loss: 0.686969 | lr: 3.68e-04 | speed: 4.94 it/s | ETA: 0.1h
+559.5s 224 Step  2600/5000 | train_loss: 0.676121 | lr: 3.58e-04 | speed: 4.96 it/s | ETA: 0.1h
+567.4s 225 Step  2650/5000 | train_loss: 0.496081 | lr: 3.49e-04 | speed: 4.98 it/s | ETA: 0.1h
+575.3s 226 Step  2700/5000 | train_loss: 0.323755 | lr: 3.39e-04 | speed: 5.00 it/s | ETA: 0.1h
+583.1s 227 Step  2750/5000 | train_loss: 0.447362 | lr: 3.30e-04 | speed: 5.02 it/s | ETA: 0.1h
+591.0s 228 Step  2800/5000 | train_loss: 0.474121 | lr: 3.21e-04 | speed: 5.04 it/s | ETA: 0.1h
+598.8s 229 Step  2850/5000 | train_loss: 0.410270 | lr: 3.11e-04 | speed: 5.06 it/s | ETA: 0.1h
+606.6s 230 Step  2900/5000 | train_loss: 0.401959 | lr: 3.02e-04 | speed: 5.08 it/s | ETA: 0.1h
+614.4s 231 Step  2950/5000 | train_loss: 0.334170 | lr: 2.92e-04 | speed: 5.10 it/s | ETA: 0.1h
+622.2s 232 Step  3000/5000 | train_loss: 0.251007 | lr: 2.83e-04 | speed: 5.11 it/s | ETA: 0.1h
+630.3s 233 
+630.3s 234 ============================================================
+630.3s 235 EVAL @ Step 3000
+630.3s 236 ============================================================
+630.3s 237 Train loss: 0.251007
+630.3s 238 Val loss:   0.684994
+630.3s 239 Time:       9.9 minutes
+630.3s 240 Best val:   2.030644
+630.3s 241 Gap:        0.433987
+633.9s 242 ✓ NEW BEST! Improved by 1.345650
+633.9s 243 ✓ Checkpoint saved
+633.9s 244 ============================================================
+633.9s 245 
+641.7s 246 Step  3050/5000 | train_loss: 0.176422 | lr: 2.74e-04 | speed: 5.03 it/s | ETA: 0.1h
+649.5s 247 Step  3100/5000 | train_loss: 0.143578 | lr: 2.65e-04 | speed: 5.05 it/s | ETA: 0.1h
+657.3s 248 Step  3150/5000 | train_loss: 0.204352 | lr: 2.56e-04 | speed: 5.07 it/s | ETA: 0.1h
+665.2s 249 Step  3200/5000 | train_loss: 0.157496 | lr: 2.47e-04 | speed: 5.08 it/s | ETA: 0.1h
+673.1s 250 Step  3250/5000 | train_loss: 0.132437 | lr: 2.38e-04 | speed: 5.10 it/s | ETA: 0.1h
+680.9s 251 Step  3300/5000 | train_loss: 0.166649 | lr: 2.29e-04 | speed: 5.11 it/s | ETA: 0.1h
+688.7s 252 Step  3350/5000 | train_loss: 0.090924 | lr: 2.20e-04 | speed: 5.13 it/s | ETA: 0.1h
+696.5s 253 Step  3400/5000 | train_loss: 0.065943 | lr: 2.12e-04 | speed: 5.14 it/s | ETA: 0.1h
+704.3s 254 Step  3450/5000 | train_loss: 0.080941 | lr: 2.03e-04 | speed: 5.16 it/s | ETA: 0.1h
+712.0s 255 Step  3500/5000 | train_loss: 0.084557 | lr: 1.95e-04 | speed: 5.17 it/s | ETA: 0.1h
+720.3s 256 
+720.3s 257 ============================================================
+720.3s 258 EVAL @ Step 3500
+720.3s 259 ============================================================
+720.3s 260 Train loss: 0.084557
+720.3s 261 Val loss:   0.323713
+720.3s 262 Time:       11.4 minutes
+720.3s 263 Best val:   0.684994
+720.3s 264 Gap:        0.239156
+723.8s 265 ✓ NEW BEST! Improved by 0.361281
+723.8s 266 ✓ Checkpoint saved
+723.8s 267 ============================================================
+723.8s 268 
+731.5s 269 Step  3550/5000 | train_loss: 0.098659 | lr: 1.87e-04 | speed: 5.10 it/s | ETA: 0.1h
+739.3s 270 Step  3600/5000 | train_loss: 0.059617 | lr: 1.79e-04 | speed: 5.11 it/s | ETA: 0.1h
+747.2s 271 Step  3650/5000 | train_loss: 0.056342 | lr: 1.71e-04 | speed: 5.13 it/s | ETA: 0.1h
+755.0s 272 Step  3700/5000 | train_loss: 0.069486 | lr: 1.64e-04 | speed: 5.14 it/s | ETA: 0.1h
+762.8s 273 Step  3750/5000 | train_loss: 0.059716 | lr: 1.56e-04 | speed: 5.16 it/s | ETA: 0.1h
+770.6s 274 Step  3800/5000 | train_loss: 0.051780 | lr: 1.49e-04 | speed: 5.17 it/s | ETA: 0.1h
+778.4s 275 Step  3850/5000 | train_loss: 0.035028 | lr: 1.42e-04 | speed: 5.18 it/s | ETA: 0.1h
+786.2s 276 Step  3900/5000 | train_loss: 0.042830 | lr: 1.36e-04 | speed: 5.20 it/s | ETA: 0.1h
+793.9s 277 Step  3950/5000 | train_loss: 0.036664 | lr: 1.29e-04 | speed: 5.21 it/s | ETA: 0.1h
+801.7s 278 Step  4000/5000 | train_loss: 0.031819 | lr: 1.23e-04 | speed: 5.22 it/s | ETA: 0.1h
+809.7s 279 
+809.7s 280 ============================================================
+809.7s 281 EVAL @ Step 4000
+809.7s 282 ============================================================
+809.7s 283 Train loss: 0.031819
+809.7s 284 Val loss:   0.546738
+809.7s 285 Time:       12.9 minutes
+809.7s 286 Best val:   0.323713
+809.7s 287 Gap:        0.514919
+809.7s 288 ⚠️  No improvement (1/20)
+809.7s 289 ============================================================
+809.7s 290 
+817.5s 291 Step  4050/5000 | train_loss: 0.021042 | lr: 1.17e-04 | speed: 5.18 it/s | ETA: 0.1h
+825.3s 292 Step  4100/5000 | train_loss: 0.023347 | lr: 1.12e-04 | speed: 5.19 it/s | ETA: 0.0h
+833.1s 293 Step  4150/5000 | train_loss: 0.016744 | lr: 1.06e-04 | speed: 5.20 it/s | ETA: 0.0h
+840.9s 294 Step  4200/5000 | train_loss: 0.024872 | lr: 1.01e-04 | speed: 5.22 it/s | ETA: 0.0h
+848.6s 295 Step  4250/5000 | train_loss: 0.026782 | lr: 9.62e-05 | speed: 5.23 it/s | ETA: 0.0h
+856.4s 296 Step  4300/5000 | train_loss: 0.012260 | lr: 9.16e-05 | speed: 5.24 it/s | ETA: 0.0h
+864.2s 297 Step  4350/5000 | train_loss: 0.017719 | lr: 8.73e-05 | speed: 5.25 it/s | ETA: 0.0h
+872.0s 298 Step  4400/5000 | train_loss: 0.027612 | lr: 8.33e-05 | speed: 5.26 it/s | ETA: 0.0h
+879.8s 299 Step  4450/5000 | train_loss: 0.016467 | lr: 7.97e-05 | speed: 5.27 it/s | ETA: 0.0h
+887.5s 300 Step  4500/5000 | train_loss: 0.019875 | lr: 7.63e-05 | speed: 5.28 it/s | ETA: 0.0h
+895.7s 301 
+895.7s 302 ============================================================
+895.7s 303 EVAL @ Step 4500
+895.7s 304 ============================================================
+895.7s 305 Train loss: 0.019875
+895.7s 306 Val loss:   0.116371
+895.7s 307 Time:       14.3 minutes
+895.7s 308 Best val:   0.323713
+895.7s 309 Gap:        0.096497
+899.2s 310 ✓ NEW BEST! Improved by 0.207342
+899.2s 311 ✓ Checkpoint saved
+899.2s 312 ============================================================
+899.2s 313 
+906.9s 314 Step  4550/5000 | train_loss: 0.014961 | lr: 7.32e-05 | speed: 5.22 it/s | ETA: 0.0h
+914.7s 315 Step  4600/5000 | train_loss: 0.013107 | lr: 7.05e-05 | speed: 5.23 it/s | ETA: 0.0h
+922.5s 316 Step  4650/5000 | train_loss: 0.021679 | lr: 6.80e-05 | speed: 5.24 it/s | ETA: 0.0h
+930.3s 317 Step  4700/5000 | train_loss: 0.009401 | lr: 6.59e-05 | speed: 5.25 it/s | ETA: 0.0h
+938.1s 318 Step  4750/5000 | train_loss: 0.012741 | lr: 6.41e-05 | speed: 5.26 it/s | ETA: 0.0h
+945.9s 319 Step  4800/5000 | train_loss: 0.017208 | lr: 6.26e-05 | speed: 5.27 it/s | ETA: 0.0h
+953.7s 320 Step  4850/5000 | train_loss: 0.019631 | lr: 6.15e-05 | speed: 5.28 it/s | ETA: 0.0h
+961.5s 321 Step  4900/5000 | train_loss: 0.011198 | lr: 6.07e-05 | speed: 5.29 it/s | ETA: 0.0h
+969.2s 322 Step  4950/5000 | train_loss: 0.015637 | lr: 6.02e-05 | speed: 5.30 it/s | ETA: 0.0h
+984.9s 323 
+984.9s 324 ============================================================
+984.9s 325 EVAL @ Step 4999
+984.9s 326 ============================================================
+984.9s 327 Train loss: 0.005640
+984.9s 328 Val loss:   0.013736
+984.9s 329 Time:       15.8 minutes
+984.9s 330 Best val:   0.116371
+984.9s 331 Gap:        0.008096
+988.4s 332 ✓ NEW BEST! Improved by 0.102635
+988.4s 333 ✓ Checkpoint saved
+988.4s 334 ============================================================
+988.4s 335 
+988.4s 336 
+988.4s 337 🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉
+988.4s 338 SUCCESS! Achieved val_loss < 0.1 at step 4999
+988.4s 339 Final validation loss: 0.013736
+988.4s 340 🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉
+988.4s 341 
+988.4s 342 
+988.4s 343 ============================================================
+988.4s 344 TRAINING COMPLETE
+988.4s 345 ============================================================
+988.4s 346 Best validation loss: 0.013736
+988.4s 347 Total time: 15.9 minutes
+988.4s 348 ============================================================
+988.6s 349 
+988.6s 350 ============================================================
+988.6s 351 FINAL EVALUATION
+988.6s 352 ============================================================
+992.6s 353 Traceback (most recent call last):
+992.6s 354 File "<string>", line 1, in <module>
+992.6s 355 File "/usr/local/lib/python3.11/dist-packages/papermill/execute.py", line 131, in execute_notebook
+992.6s 356 raise_for_execution_errors(nb, output_path)
+992.6s 357 File "/usr/local/lib/python3.11/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+992.6s 358 raise error
+992.6s 359 papermill.exceptions.PapermillExecutionError:
+992.6s 360 ---------------------------------------------------------------------------
+992.6s 361 Exception encountered at "In [19]":
+992.6s 362 ---------------------------------------------------------------------------
+992.6s 363 UnpicklingError                           Traceback (most recent call last)
+992.6s 364 /tmp/ipykernel_19/3372783834.py in <cell line: 0>()
+992.6s 365 8 # ========== Load Best Model Checkpoint ==========
+992.6s 366 9 # Load the model with best validation loss from training
+992.6s 367 ---> 10 checkpoint = torch.load('best_model.pt')
+992.6s 368 11 # checkpoint is a dictionary containing:
+992.6s 369 12 # - model: state_dict with all trained weights
+992.6s 370 
+992.6s 371 /usr/local/lib/python3.11/dist-packages/torch/serialization.py in load(f, map_location, pickle_module, weights_only, mmap, **pickle_load_args)
+992.6s 372 1468                         )
+992.6s 373 1469                     except pickle.UnpicklingError as e:
+992.6s 374 -> 1470                         raise pickle.UnpicklingError(_get_wo_message(str(e))) from None
+992.6s 375 1471                 return _load(
+992.6s 376 1472                     opened_zipfile,
+992.6s 377 
+992.6s 378 UnpicklingError: Weights only load failed. This file can still be loaded, to do so you have two options, do those steps only if you trust the source of the checkpoint.
+992.6s 379 (1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+992.6s 380 (2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+992.6s 381 WeightsUnpickler error: Unsupported global: GLOBAL __main__.TrainingConfig was not an allowed global by default. Please use `torch.serialization.add_safe_globals([TrainingConfig])` or the `torch.serialization.safe_globals([TrainingConfig])` context manager to allowlist this global if you trust this class/function.
+992.6s 382 
+992.6s 383 Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+992.6s 384 
+996.4s 385 /usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["remove_papermill_header.RemovePapermillHeader"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+996.4s 386 warn(
+996.5s 387 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+996.8s 388 [NbConvertApp] Writing 123196 bytes to __notebook__.ipynb
+999.2s 389 /usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["nbconvert.preprocessors.ExtractOutputPreprocessor"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+999.2s 390 warn(
+999.3s 391 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1000.2s 392 [NbConvertApp] Writing 490523 bytes to __results__.html

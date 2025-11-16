@@ -1,0 +1,42 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: What light through yonder window
+
+------------------------------------------------------------
+
+What light through yonder window,
+Who cojured!
+My lord, so unsett them,
+As if you hit these and make thee take much displeased voice,
+And buried.
+
+JULIET:
+Do, good morrow, speak,
+What is this seven thing that should have given his business.
+
+GLOUCESTER:
+This is the spaketh foul slily from weeping.
+
+L h WoodAdederate with a Christian-born days?
+
+GLOUCESTER:
+God-place!
+What is the poison of his rashness?
+
+BUCKINGHAM:
+You know not what?
+
+GLOUCESTER:
+I know not what; you have
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================

@@ -1,0 +1,41 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: Now is the winter of our discontent
+
+------------------------------------------------------------
+
+Now is the winter of our discontent;
+Murder me, my lord, I'll call him father. Is he
+ plays, as he is in one lies a bay.
+
+Second Citizen:
+What pleasure is't thou?
+
+First Murderer:
+I am in, but keeps in the chairs of night.
+
+Second Murderer:
+ purse affords, but itarry the ground, my good lord.
+
+Second Murderer:
+My but yet, but it were it concluded,
+Thou need'st;
+I'll not; for then he is fellows calm and that danger will be egars that end.
+
+First Murderer:
+Sir John of Gaunt, but this ear.
+
+First Murderer:
+
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================

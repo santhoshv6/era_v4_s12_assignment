@@ -1,0 +1,38 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: Once more unto the breach
+
+------------------------------------------------------------
+
+Once more unto the breach of mine;
+And IWind away to my sits,
+Alas, though I see poor rest out of all,
+In mine own I have
+ immortal all this which days, that Angelo's
+That want's sake, against the king,
+In thine and disvalued.
+
+QUEEN ELIZABETH:
+Pray you, go thy word, you have heard of your happiness
+The country of God, our brother?
+
+DUKE VINCENTIO:
+It will be put you in your faithful love my brother's son,
+To credit his pale English crown.
+
+LUCIO:
+Uncle, not for my brother's son.
+
+KING RICHARD III
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================

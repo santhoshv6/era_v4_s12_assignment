@@ -1,0 +1,40 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: A horse! A horse! My kingdom
+
+------------------------------------------------------------
+
+A horse! A horse! My kingdom, and tent
+In royalties and his alms,
+Let him be at his sake; but he hath been so
+The presentfully made and favour, and kept dead and Derby,
+Standing the world.
+
+KING RICHARD II:
+ dens, 'twere well!
+
+Lord Marshal:
+He hath wrong'd from the holy silent humour: not my sovereignman and fight in the world.
+
+THOMAS MOWBRAY:
+A parlous, like a very liar, untimely
+ Brittanyam,
+That at her force.
+
+ groans must be there dead before
+The king's goodly deed! stand on him.
+
+KING RICHARD II:
+Why
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================

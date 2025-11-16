@@ -1,0 +1,43 @@
+============================================================
+GPT-2 SHAKESPEARE TEXT GENERATION
+============================================================
+
+Prompt: The quality of mercy
+
+------------------------------------------------------------
+
+The quality of mercy, and Saint George, and massacre!
+
+KING RICHARD II:
+Thus at last old arms, that's dead! O!
+
+NORTHUMBERLAND:
+Let me embrace.
+
+KING RICHARD III:
+Un's dead- fair blood is my heart indeed.
+
+KING RICHARD II:
+Wraketh thusugs and so much to wagging of both show.
+
+KING RICHARD II:
+Let us be miserable.
+
+QUEEN ELIZABETH:
+I would thou both are soft, and get thee both.
+
+RATCLIFF:
+You are gentle and gentlemen.
+
+RICHARD III:
+I will go on.
+
+------------------------------------------------------------
+
+Model Information:
+- Architecture: GPT-2 (124M parameters)
+- Training Steps: 4,999
+- Validation Loss: 0.013736
+- Dataset: Shakespeare corpus
+- Context Length: 256 tokens
+============================================================
